@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Отзыв о MAX Chat Exporter</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="feedback.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="product">MAX Chat Exporter</p>
+      <h1>Спасибо, что попробовали расширение!</h1>
+      <p>Если у вас найдётся полминуты, расскажите, почему вы решили его удалить. Ваш ответ поможет мне сделать расширение лучше.</p>
+    </header>
+
+    <fieldset id="reasons">
+      <legend>Почему вы удалили расширение?</legend>
+      <p class="hint">Можно выбрать несколько вариантов.</p>
+      <div class="choices">
+        <label><input type="checkbox" value="Расширение не заработало." autocomplete="off"> Расширение не заработало.</label>
+        <label><input type="checkbox" value="Сохранилась не вся переписка." autocomplete="off"> Сохранилась не вся переписка.</label>
+        <label><input type="checkbox" value="Не сохранились вложения." autocomplete="off"> Не сохранились вложения.</label>
+        <label><input type="checkbox" value="Экспорт занимает слишком много времени." autocomplete="off"> Экспорт занимает слишком много времени.</label>
+        <label><input type="checkbox" value="Не хватило нужной функции." autocomplete="off"> Не хватило нужной функции.</label>
+        <label><input type="checkbox" value="Не разобрался, как пользоваться." autocomplete="off"> Не разобрался, как пользоваться.</label>
+        <label><input type="checkbox" value="Беспокоюсь о конфиденциальности." autocomplete="off"> Беспокоюсь о конфиденциальности.</label>
+        <label><input type="checkbox" value="Нашёл другое расширение." autocomplete="off"> Нашёл другое расширение.</label>
+        <label><input type="checkbox" value="Всё необходимое уже сохранил." autocomplete="off"> Всё необходимое уже сохранил.</label>
+        <label><input type="checkbox" value="Другое." autocomplete="off"> Другое.</label>
+      </div>
+    </fieldset>
+
+    <label class="comment-label" for="comment">Комментарий <span>(необязательно)</span></label>
+    <textarea id="comment" rows="4" aria-describedby="comment-hint" autocomplete="off"></textarea>
+    <p class="hint" id="comment-hint">Пожалуйста, не вставляйте переписку, имена собеседников и данные из чатов.</p>
+
+    <div class="actions">
+      <p id="delivery-hint" hidden>Скопируйте отзыв и при желании отправьте его разработчику в Telegram. Страница не отправляет ответы автоматически.</p>
+      <button id="copy" type="button" aria-describedby="delivery-hint copy-status" hidden>Скопировать отзыв</button>
+      <a class="telegram" href="https://t.me/Rasshireniya" target="_blank" rel="noopener noreferrer">Написать в Telegram ↗</a>
+      <p id="copy-status" class="hint" role="status"></p>
+    </div>
+
+    <footer>
+      <a href="../">Политика конфиденциальности</a>
+      <a href="../terms.html">Условия использования</a>
+    </footer>
+  </main>
+</body>
+</html>
