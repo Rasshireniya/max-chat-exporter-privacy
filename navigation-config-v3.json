@@ -1,0 +1,46 @@
+{
+  "schema": "max.navigation.v3",
+  "version": 4,
+  "minVersion": "0.5.50",
+  "maxVersion": "0.5.50",
+  "layouts": [
+    {
+      "id": "layout-mixed-history",
+      "roles": {
+        "opened": "openedChat",
+        "list": "scrollListScrollable",
+        "row": "cell",
+        "selected": "cell--selected",
+        "title": "text",
+        "header": "text",
+        "history": "scrollListScrollable",
+        "message": "message",
+        "voice": "attachAudio",
+        "transcript": "transcription",
+        "photo": "attachImage",
+        "video": "attachVideo",
+        "document": "attachFile",
+        "control": "button--inside"
+      }
+    },
+    {
+      "id": "layout-window-history",
+      "roles": {
+        "opened": "openedChat",
+        "list": "scrollListScrollable",
+        "row": "cell",
+        "selected": "cell--selected",
+        "title": "text",
+        "header": "text",
+        "history": "windowChatScrollListScrollable",
+        "message": "message",
+        "voice": "attachAudio",
+        "transcript": "transcription",
+        "photo": "attachImage",
+        "video": "attachVideo",
+        "document": "attachFile",
+        "control": "button--inside"
+      }
+    }
+  ]
+}
