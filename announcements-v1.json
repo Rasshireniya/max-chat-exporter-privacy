@@ -1,0 +1,22 @@
+{
+  "schema": "announcements.v1",
+  "announcements": [
+    {
+      "id": "max-feedback-first-051",
+      "type": "feedback",
+      "title": "Помогите сделать расширение лучше ❤️",
+      "text": "Спасибо, что пользуетесь нашим расширением для сохранения переписок в MAX!\n\nМне очень важно понимать, для каких задач вы его используете, какие возможности вам особенно полезны и чего вам не хватает.\n\nБуду благодарен, если вы оставите честную оценку и поделитесь своим опытом в Chrome Web Store.\n\nВаши отзывы и предложения помогут мне определить направления дальнейшего развития расширения и сделать его удобнее именно для вас",
+      "enabled": true,
+      "startsAt": null,
+      "endsAt": null,
+      "minVersion": "0.5.51",
+      "maxVersion": null,
+      "priority": 50,
+      "repeat": { "maxShows": 1, "intervalDays": 1 },
+      "cta": {
+        "label": "Оценить расширение",
+        "url": "https://chromewebstore.google.com/detail/fghkdhnpjoombdfkmkmhjilejiaokokh/reviews"
+      }
+    }
+  ]
+}
